@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+﻿import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { SkylineLogo } from "./SkylineLogo";
 import { Menu, X } from "lucide-react";
@@ -22,8 +22,8 @@ export function SiteHeader() {
   }
 
   return (
-    <header className="sticky top-0 z-50 hairline-b bg-background/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-6 lg:px-10">
+    <header className="sticky top-0 z-50 hairline-b bg-background/80 backdrop-blur-xl border-t-2 border-t-brand">
+      <div className="mx-auto flex h-24 max-w-[1440px] items-center justify-between px-6 lg:px-10">
         <Link to="/" className="flex items-center">
           <SkylineLogo />
         </Link>
@@ -65,7 +65,7 @@ export function SiteHeader() {
           {!isInternal && (
             <a
               href="/#booking"
-              className="inline-flex items-center bg-foreground px-5 py-2.5 font-display text-xs uppercase tracking-wider-2 text-background transition-opacity hover:opacity-90"
+              className="inline-flex items-center bg-brand px-5 py-2.5 font-display text-xs uppercase tracking-wider-2 text-background transition-opacity hover:opacity-90"
             >
               {t("common.reserve")}
             </a>
@@ -117,7 +117,7 @@ export function SiteHeader() {
               <a
                 href="/#booking"
                 onClick={() => setOpen(false)}
-                className="mt-3 inline-flex items-center justify-center bg-foreground px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background"
+                className="mt-3 inline-flex items-center justify-center bg-brand px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background"
               >
                 {t("common.reserve")}
               </a>

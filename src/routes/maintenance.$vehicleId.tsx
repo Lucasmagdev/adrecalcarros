@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+﻿import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, Check, X, AlertTriangle } from "lucide-react";
 import { InternalAccessPrompt } from "@/components/InternalAccessPrompt";
@@ -10,7 +10,7 @@ import { ChecklistState, checklistItems, stateOrder, stateTransitions } from "@/
 
 export const Route = createFileRoute("/maintenance/$vehicleId")({
   head: () => ({
-    meta: [{ title: "Skyline maintenance checklist" }, { name: "robots", content: "noindex" }],
+    meta: [{ title: "AD Rental Car — Maintenance Checklist" }, { name: "robots", content: "noindex" }],
   }),
   component: ChecklistPage,
   notFoundComponent: ChecklistNotFound,
@@ -163,7 +163,7 @@ function ChecklistPage() {
                     className={`flex items-center gap-2 ${isCurrent ? "text-foreground" : reached ? "text-silver" : "text-silver/40"}`}
                   >
                     <span
-                      className={`h-6 w-6 hairline flex items-center justify-center font-display text-[10px] ${isCurrent ? "bg-foreground text-background" : ""}`}
+                      className={`h-6 w-6 hairline flex items-center justify-center font-display text-[10px] ${isCurrent ? "bg-brand text-background" : ""}`}
                     >
                       {i + 1}
                     </span>
@@ -208,7 +208,7 @@ function ChecklistPage() {
             </div>
             <button
               onClick={() => transition("IN_PROGRESS")}
-              className="mt-10 w-full bg-foreground px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90 transition-opacity"
+              className="mt-10 w-full bg-brand px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90 transition-opacity"
             >
               → {t("maintenance.state.IN_PROGRESS")}
             </button>
@@ -313,7 +313,7 @@ function ChecklistPage() {
                         className={`w-full px-4 py-3 font-display text-[11px] uppercase tracking-wider-2 transition-opacity disabled:opacity-30 disabled:cursor-not-allowed ${
                           danger
                             ? "bg-danger text-white hover:opacity-90"
-                            : "bg-foreground text-background hover:opacity-90"
+                            : "bg-brand text-background hover:opacity-90"
                         }`}
                       >
                         → {t(`maintenance.state.${next}`)}

@@ -1,4 +1,4 @@
-import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+﻿import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
 import { ArrowLeft, Calendar, Check, Gauge, MapPin, Shield, Users, Zap } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -19,10 +19,10 @@ import {
 export const Route = createFileRoute("/fleet/$id")({
   head: () => ({
     meta: [
-      { title: "Reserve a premium vehicle - Skyline" },
+      { title: "Reserve a vehicle - AD Rental Car LLC" },
       {
         name: "description",
-        content: "Configure and reserve a premium vehicle from the Skyline fleet.",
+        content: "Reserve a vehicle from AD Rental Car LLC in Clinton, MA.",
       },
     ],
   }),
@@ -329,7 +329,7 @@ function VehicleDetailPage() {
             <button
               type="submit"
               disabled={!isAvailable || Boolean(confirmationId)}
-              className="mt-6 w-full bg-foreground px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-90 transition-opacity"
+              className="mt-6 w-full bg-brand px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-90 transition-opacity"
             >
               {confirmationId
                 ? t("vehicle.confirmed", { id: confirmationId })
@@ -539,10 +539,10 @@ function Toggle({
         <span className="block text-xs text-silver">{sub}</span>
       </span>
       <span
-        className={`h-5 w-9 hairline relative transition-colors ${checked ? "bg-foreground" : ""}`}
+        className={`h-5 w-9 hairline relative transition-colors ${checked ? "bg-brand" : ""}`}
       >
         <span
-          className={`absolute top-0.5 h-3.5 w-3.5 transition-all ${checked ? "right-0.5 bg-background" : "left-0.5 bg-foreground"}`}
+          className={`absolute top-0.5 h-3.5 w-3.5 transition-all ${checked ? "right-0.5 bg-background" : "left-0.5 bg-brand"}`}
         />
       </span>
     </button>

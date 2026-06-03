@@ -8,7 +8,7 @@ import { useLocale } from "@/contexts/LocaleContext";
 
 export const Route = createFileRoute("/maintenance/")({
   head: () => ({
-    meta: [{ title: "Skyline — Maintenance" }, { name: "robots", content: "noindex" }],
+    meta: [{ title: "AD Rental Car — Maintenance" }, { name: "robots", content: "noindex" }],
   }),
   component: MaintenanceList,
 });

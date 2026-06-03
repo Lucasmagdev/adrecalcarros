@@ -29,8 +29,8 @@ export function SiteFooter() {
               links: [
                 { label: t("common.admin"), href: "/admin" },
                 { label: t("common.maintenance"), href: "/maintenance" },
-                { label: t("footer.membership"), href: "mailto:concierge@skyline.example" },
-                { label: t("footer.contact"), href: "mailto:concierge@skyline.example" },
+                { label: t("footer.membership"), href: "tel:+13513563136" },
+                { label: t("footer.contact"), href: "tel:+13513563136" },
               ],
             },
             {
@@ -38,11 +38,11 @@ export function SiteFooter() {
               links: [
                 {
                   label: t("footer.terms"),
-                  href: "mailto:concierge@skyline.example?subject=Terms",
+                  href: "tel:+13513563136",
                 },
                 {
                   label: t("footer.privacy"),
-                  href: "mailto:concierge@skyline.example?subject=Privacy",
+                  href: "tel:+13513563136",
                 },
                 { label: t("footer.insurance"), href: "/#booking" },
                 { label: t("footer.compliance"), href: "/admin" },
@@ -50,7 +50,7 @@ export function SiteFooter() {
             },
           ].map((col) => (
             <div key={col.title}>
-              <h4 className="font-display text-xs uppercase tracking-wider-2 text-foreground">
+              <h4 className="font-display text-xs uppercase tracking-wider-2 text-brand">
                 {col.title}
               </h4>
               <ul className="mt-5 space-y-3">
@@ -70,9 +70,9 @@ export function SiteFooter() {
         </div>
         <div className="hairline-t mt-16 pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <p className="text-xs text-silver/60 font-display tracking-wider-2 uppercase">
-            © {new Date().getFullYear()} Skyline Car Rental - {t("footer.rights")}
+            © {new Date().getFullYear()} AD Rental Car LLC - {t("footer.rights")}
           </p>
-          <p className="text-xs text-silver/60 font-display tracking-wider-2 uppercase">
+          <p className="text-xs text-brand font-display tracking-wider-2 uppercase">
             {t("footer.tagline")}
           </p>
         </div>

@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+﻿import { createFileRoute, Link } from "@tanstack/react-router";
 import { Plus, Wrench } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { useFleetData } from "@/contexts/FleetDataContext";
@@ -63,7 +63,7 @@ function AdminFleet() {
         <div className="flex flex-wrap gap-3">
           <button
             onClick={() => setDialogOpen(true)}
-            className="inline-flex items-center gap-2 bg-foreground px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90"
+            className="inline-flex items-center gap-2 bg-brand px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90"
           >
             <Plus className="h-4 w-4" /> {t("admin.addVehicle")}
           </button>
@@ -216,7 +216,7 @@ function AdminFleet() {
 
             <button
               type="submit"
-              className="mt-6 w-full bg-foreground px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90"
+              className="mt-6 w-full bg-brand px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90"
             >
               {t("admin.saveVehicle")}
             </button>

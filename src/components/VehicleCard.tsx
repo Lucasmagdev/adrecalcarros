@@ -1,4 +1,4 @@
-import { Users, Fuel, Gauge } from "lucide-react";
+﻿import { Users, Fuel, Gauge } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/contexts/LocaleContext";
 import type { Vehicle, VehicleStatus } from "@/types/fleet";
@@ -47,7 +47,7 @@ export function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
       {/* Body */}
       <div className="flex flex-1 flex-col p-5">
         <div className="hairline-b pb-4">
-          <p className="font-display text-[11px] uppercase tracking-wider-2 text-silver">
+          <p className="font-display text-[11px] uppercase tracking-wider-2 text-brand">
             {vehicle.brand}
           </p>
           <h3 className="font-display text-xl uppercase tracking-display text-foreground mt-1">
@@ -69,7 +69,7 @@ export function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
             <p className="font-display text-[10px] uppercase tracking-wider-2 text-silver">
               {t("vehicle.from")}
             </p>
-            <p className="font-display text-2xl text-foreground leading-none mt-1">
+            <p className="font-display text-2xl text-brand leading-none mt-1">
               {formatCurrency(vehicle.pricePerDay)}
               <span className="text-sm text-silver ml-1">{t("vehicle.perDay")}</span>
             </p>
@@ -77,7 +77,7 @@ export function VehicleCard({ vehicle }: { vehicle: Vehicle }) {
           <Link
             to="/fleet/$id"
             params={{ id: vehicle.id }}
-            className="bg-foreground px-4 py-2.5 font-display text-[11px] uppercase tracking-wider-2 text-background transition-opacity hover:opacity-90"
+            className="bg-brand px-4 py-2.5 font-display text-[11px] uppercase tracking-wider-2 text-background transition-opacity hover:opacity-90"
           >
             {vehicle.status === "AVAILABLE" ? t("vehicle.reserve") : t("vehicle.view")}
           </Link>

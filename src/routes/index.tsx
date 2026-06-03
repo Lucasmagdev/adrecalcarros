@@ -1,4 +1,4 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+﻿import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Calendar, MapPin } from "lucide-react";
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -20,16 +20,16 @@ import heroCar from "@/assets/hero-car.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Skyline Car Rental — Premium Fleet, Surgical Service" },
+      { title: "AD Rental Car LLC — Sales, Weekly & Monthly Car Rentals" },
       {
         name: "description",
         content:
-          "Drive sport, SUV, electric and supercars from Skyline. A curated luxury fleet with transparent pricing and on-demand reservations.",
+          "AD Rental Car LLC offers car sales and weekly or monthly rentals in Clinton, MA. Call +1 (351) 356-3136.",
       },
-      { property: "og:title", content: "Skyline Car Rental" },
+      { property: "og:title", content: "AD Rental Car LLC" },
       {
         property: "og:description",
-        content: "Premium automotive experiences. Curated fleet, surgical service.",
+        content: "Car sales and weekly or monthly rentals. Clinton, MA.",
       },
     ],
   }),
@@ -110,8 +110,8 @@ function HomePage() {
         <div className="relative mx-auto max-w-[1440px] px-6 lg:px-10 pt-24 pb-40 md:pt-32 md:pb-56">
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-6">
-              <span className="h-px w-12 bg-silver" />
-              <span className="font-display text-[11px] uppercase tracking-wider-2 text-silver">
+              <span className="h-px w-12 bg-brand" />
+              <span className="font-display text-[11px] uppercase tracking-wider-2 text-brand">
                 {t("home.eyebrow")}
               </span>
             </div>
@@ -129,7 +129,7 @@ function HomePage() {
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <a
                 href="#fleet"
-                className="group inline-flex items-center gap-3 bg-foreground px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background"
+                className="group inline-flex items-center gap-3 bg-brand px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background"
               >
                 {t("home.hero.explore")}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -177,7 +177,7 @@ function HomePage() {
               <div className="flex items-center justify-center p-4">
                 <button
                   type="submit"
-                  className="w-full bg-foreground px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90 transition-opacity"
+                  className="w-full bg-brand px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90 transition-opacity"
                 >
                   {t("home.booking.check")}
                 </button>
@@ -202,7 +202,7 @@ function HomePage() {
             { v: "100%", l: t("home.stats.insurance") },
           ].map((s, i) => (
             <div key={i} className={`p-8 ${i === 0 ? "border-l-0 pl-0 md:pl-8" : ""}`}>
-              <p className="font-display text-4xl md:text-5xl text-foreground">{s.v}</p>
+              <p className="font-display text-4xl md:text-5xl text-brand">{s.v}</p>
               <p className="mt-2 font-display text-[11px] uppercase tracking-wider-2 text-silver">
                 {s.l}
               </p>
@@ -215,7 +215,7 @@ function HomePage() {
       <section id="fleet" className="mx-auto max-w-[1440px] px-6 lg:px-10 mt-32">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
-            <span className="font-display text-[11px] uppercase tracking-wider-2 text-silver">
+            <span className="font-display text-[11px] uppercase tracking-wider-2 text-brand">
               {t("home.fleet.eyebrow")}
             </span>
             <h2 className="mt-4 font-display text-5xl md:text-6xl uppercase tracking-display text-foreground">
@@ -230,7 +230,7 @@ function HomePage() {
                 key={c}
                 onClick={() => setCategory(c)}
                 className={`hairline px-4 py-2 font-display text-[11px] uppercase tracking-wider-2 hover-surface ${
-                  category === c ? "bg-foreground text-background border-foreground" : "text-silver"
+                  category === c ? "bg-brand text-background border-brand" : "text-silver"
                 }`}
               >
                 {t(`common.category.${c.toLowerCase()}`)}
@@ -257,8 +257,8 @@ function HomePage() {
             </h3>
             <p className="mt-4 text-silver max-w-md">{t("home.cta.copy")}</p>
             <a
-              href="mailto:concierge@skyline.example?subject=Skyline%20Club%20membership"
-              className="mt-8 inline-flex items-center gap-3 bg-foreground px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background"
+              href="tel:+13513563136"
+              className="mt-8 inline-flex items-center gap-3 bg-brand px-6 py-4 font-display text-xs uppercase tracking-wider-2 text-background"
             >
               {t("home.cta.apply")}
               <ArrowRight className="h-4 w-4" />

@@ -75,24 +75,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Skyline Car Rental — Premium Fleet" },
+      { title: "AD Rental Car LLC — Sales, Weekly & Monthly Car Rentals" },
       {
         name: "description",
-        content: "Premium automotive experiences. Curated fleet, surgical service.",
+        content: "AD Rental Car LLC offers car sales and weekly or monthly rentals in Clinton, MA. Call +1 (351) 356-3136.",
       },
-      { name: "author", content: "Skyline Car Rental" },
-      { property: "og:title", content: "Skyline Car Rental — Premium Fleet" },
+      { name: "author", content: "AD Rental Car LLC" },
+      { property: "og:title", content: "AD Rental Car LLC — Sales & Car Rentals" },
       {
         property: "og:description",
-        content: "Premium automotive experiences. Curated fleet, surgical service.",
+        content: "Car sales and weekly or monthly rentals in Clinton, MA.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
 
-      { name: "twitter:title", content: "Skyline Car Rental — Premium Fleet" },
+      { name: "twitter:title", content: "AD Rental Car LLC — Sales & Car Rentals" },
       {
         name: "twitter:description",
-        content: "Premium automotive experiences. Curated fleet, surgical service.",
+        content: "Car sales and weekly or monthly rentals in Clinton, MA.",
       },
       {
         property: "og:image",
@@ -106,6 +106,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,

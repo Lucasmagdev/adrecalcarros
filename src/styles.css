@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
@@ -6,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * SKYLINE CAR RENTAL — Luxury Dark Automotive Design System
+ * AD RENTAL CAR LLC — Automotive Design System
  * Pure blacks, silver accents, surgical use of red for critical alerts.
  */
 
@@ -40,6 +39,7 @@
   --color-warning: var(--warning);
   --color-danger: var(--danger);
   --color-skyline-blue: var(--skyline-blue);
+  --color-brand: var(--brand-orange);
   --color-surface-1: var(--surface-1);
   --color-surface-2: var(--surface-2);
   --color-surface-3: var(--surface-3);
@@ -52,55 +52,56 @@
 :root {
   --radius: 0.25rem;
 
-  /* Core neutrals — true blacks */
-  --background: oklch(0.02 0 0); /* #0A0A0A */
-  --foreground: oklch(1 0 0); /* #FFFFFF */
+  /* Core — dark navy from AD Rental Car LLC brand */
+  --background: oklch(0.08 0.04 250);   /* deep navy */
+  --foreground: oklch(1 0 0);           /* white */
 
-  --surface-1: oklch(0.08 0 0); /* #111111 cards */
-  --surface-2: oklch(0.12 0 0); /* #1A1A1A inputs/hover */
-  --surface-3: oklch(0.16 0 0); /* elevated */
+  --surface-1: oklch(0.12 0.04 250);   /* cards */
+  --surface-2: oklch(0.16 0.04 250);   /* inputs / hover */
+  --surface-3: oklch(0.20 0.04 250);   /* elevated */
 
-  --card: oklch(0.08 0 0);
+  --card: oklch(0.12 0.04 250);
   --card-foreground: oklch(1 0 0);
-  --popover: oklch(0.08 0 0);
+  --popover: oklch(0.12 0.04 250);
   --popover-foreground: oklch(1 0 0);
 
-  /* Primary = white-on-black inverse */
-  --primary: oklch(1 0 0);
-  --primary-foreground: oklch(0.02 0 0);
+  /* Primary = brand orange */
+  --primary: oklch(0.70 0.20 47);       /* #F97316 orange */
+  --primary-foreground: oklch(1 0 0);   /* white */
 
-  --secondary: oklch(0.12 0 0);
+  --secondary: oklch(0.16 0.04 250);
   --secondary-foreground: oklch(1 0 0);
 
-  --muted: oklch(0.12 0 0);
-  --muted-foreground: oklch(0.62 0 0); /* silver-ish */
+  --muted: oklch(0.16 0.04 250);
+  --muted-foreground: oklch(0.62 0 0);
 
-  --accent: oklch(0.16 0 0);
+  --accent: oklch(0.20 0.04 250);
   --accent-foreground: oklch(1 0 0);
 
-  --silver: oklch(0.78 0 0); /* #C0C0C0 */
-  --skyline-blue: oklch(0.36 0.18 270); /* #1B2FA8 */
+  --silver: oklch(0.78 0 0);
+  --brand-orange: oklch(0.70 0.20 47);  /* logo orange */
+  --skyline-blue: oklch(0.36 0.18 270); /* kept for charts */
 
-  --success: oklch(0.72 0.18 145); /* #22C55E */
-  --warning: oklch(0.78 0.16 75); /* #F59E0B */
-  --danger: oklch(0.64 0.24 25); /* #EF4444 */
+  --success: oklch(0.72 0.18 145);
+  --warning: oklch(0.78 0.16 75);
+  --danger: oklch(0.64 0.24 25);
   --destructive: oklch(0.64 0.24 25);
   --destructive-foreground: oklch(1 0 0);
 
   --hairline: oklch(1 0 0 / 0.08);
   --border: oklch(1 0 0 / 0.08);
   --input: oklch(1 0 0 / 0.12);
-  --ring: oklch(0.78 0 0);
+  --ring: oklch(0.70 0.20 47);
 
   --chart-1: oklch(0.78 0 0);
-  --chart-2: oklch(0.36 0.18 270);
+  --chart-2: oklch(0.70 0.20 47);
   --chart-3: oklch(0.72 0.18 145);
   --chart-4: oklch(0.78 0.16 75);
   --chart-5: oklch(0.64 0.24 25);
 }
 
 .dark {
-  --background: oklch(0.02 0 0);
+  --background: oklch(0.08 0.04 250);
   --foreground: oklch(1 0 0);
 }
 

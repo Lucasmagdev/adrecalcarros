@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+﻿import { Link } from "@tanstack/react-router";
 import { ArrowLeft, LockKeyhole } from "lucide-react";
 
 import { useLocale } from "@/contexts/LocaleContext";
@@ -32,7 +32,7 @@ export function InternalAccessPrompt({ title, description, returnTo }: InternalA
             <Link
               to="/sign-in"
               search={{ returnTo }}
-              className="bg-foreground px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90"
+              className="bg-brand px-5 py-3 font-display text-xs uppercase tracking-wider-2 text-background hover:opacity-90"
             >
               {t("common.signIn")}
             </Link>

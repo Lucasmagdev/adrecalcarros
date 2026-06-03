@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+﻿import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { useFleetData } from "@/contexts/FleetDataContext";
 import { useLocale } from "@/contexts/LocaleContext";
@@ -35,7 +35,7 @@ function AdminReservations() {
             key={f}
             onClick={() => setFilter(f)}
             className={`hairline px-4 py-2 font-display text-[10px] uppercase tracking-wider-2 ${
-              filter === f ? "bg-foreground text-background" : "text-silver hover-surface"
+              filter === f ? "bg-brand text-background" : "text-silver hover-surface"
             }`}
           >
             {f === "ALL" ? t("common.category.all") : t(`common.status.${f.toLowerCase()}`)}

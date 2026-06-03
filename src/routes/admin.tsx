@@ -1,4 +1,4 @@
-import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
+﻿import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { LayoutDashboard, Car, CalendarCheck, Wrench, ArrowLeft } from "lucide-react";
 import { SkylineLogo } from "@/components/SkylineLogo";
 import { InternalAccessPrompt } from "@/components/InternalAccessPrompt";
@@ -7,7 +7,7 @@ import { useLocale } from "@/contexts/LocaleContext";
 
 export const Route = createFileRoute("/admin")({
   head: () => ({
-    meta: [{ title: "Skyline Admin" }, { name: "robots", content: "noindex" }],
+    meta: [{ title: "AD Rental Car — Admin" }, { name: "robots", content: "noindex" }],
   }),
   component: AdminLayout,
 });
@@ -53,7 +53,7 @@ function AdminLayout() {
                 to={item.to}
                 className={`flex items-center gap-3 px-3 py-2.5 font-display text-xs uppercase tracking-wider-2 transition-colors ${
                   active
-                    ? "bg-foreground text-background"
+                    ? "bg-brand text-background"
                     : "text-silver hover:text-foreground hover:bg-white/[0.04]"
                 }`}
               >
@@ -106,7 +106,7 @@ function AdminLayout() {
                 <Link
                   key={item.to}
                   to={item.to}
-                  className={`shrink-0 hairline px-3 py-1.5 font-display text-[10px] uppercase tracking-wider-2 ${active ? "bg-foreground text-background" : "text-silver"}`}
+                  className={`shrink-0 hairline px-3 py-1.5 font-display text-[10px] uppercase tracking-wider-2 ${active ? "bg-brand text-background" : "text-silver"}`}
                 >
                   {t(item.labelKey)}
                 </Link>
