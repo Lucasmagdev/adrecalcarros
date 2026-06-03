@@ -5,13 +5,11 @@ import {
   createRootRouteWithContext,
   useRouter,
   HeadContent,
-  Scripts,
 } from "@tanstack/react-router";
 
 import { AuthProvider } from "@/contexts/AuthContext";
 import { FleetDataProvider } from "@/contexts/FleetDataContext";
 import { LocaleProvider } from "@/contexts/LocaleContext";
-import appCss from "../styles.css?url";
 
 function NotFoundComponent() {
   return (
@@ -71,72 +69,10 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "AD Rental Car LLC — Sales, Weekly & Monthly Car Rentals" },
-      {
-        name: "description",
-        content: "AD Rental Car LLC offers car sales and weekly or monthly rentals in Clinton, MA. Call +1 (351) 356-3136.",
-      },
-      { name: "author", content: "AD Rental Car LLC" },
-      { property: "og:title", content: "AD Rental Car LLC — Sales & Car Rentals" },
-      {
-        property: "og:description",
-        content: "Car sales and weekly or monthly rentals in Clinton, MA.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-
-      { name: "twitter:title", content: "AD Rental Car LLC — Sales & Car Rentals" },
-      {
-        name: "twitter:description",
-        content: "Car sales and weekly or monthly rentals in Clinton, MA.",
-      },
-      {
-        property: "og:image",
-        content:
-          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/0b7cfea2-873a-4e23-9371-3254b5fecba4",
-      },
-      {
-        name: "twitter:image",
-        content:
-          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/0b7cfea2-873a-4e23-9371-3254b5fecba4",
-      },
-    ],
-    links: [
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap",
-      },
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-    ],
-  }),
-  shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
 });
-
-function RootShell({ children }: { children: React.ReactNode }) {
-  return (
-    <html lang="en">
-      <head>
-        <HeadContent />
-      </head>
-      <body>
-        {children}
-        <Scripts />
-      </body>
-    </html>
-  );
-}
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
@@ -146,7 +82,7 @@ function RootComponent() {
       <LocaleProvider>
         <AuthProvider>
           <FleetDataProvider>
-            {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+            <HeadContent />
             <Outlet />
           </FleetDataProvider>
         </AuthProvider>
